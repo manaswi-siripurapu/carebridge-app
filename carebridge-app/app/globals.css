@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sage-deep: #659287;
+  --color-sage-deep-dark: #4E7268;
+  --color-sage: #88BDA4;
+  --color-mint-soft: #B1D3B9;
+  --color-mint-pale: #E6F2DD;
+  --color-charcoal: #26332F;
+  --color-charcoal-soft: #5B6864;
+  --color-amber: #D98E4A;
+  --color-amber-dark: #B8712F;
+  --color-amber-soft: #FBEAD9;
+}
+
+:root {
+  --font-body: var(--font-inter);
+  --font-display: var(--font-source-serif);
+  --font-data: var(--font-plex-mono);
+}
+
+.font-body {
+  font-family: var(--font-body), sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-display), serif;
+}
+
+.font-data {
+  font-family: var(--font-data), monospace;
+}
+
+@keyframes gentle-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(217, 142, 74, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(217, 142, 74, 0);
+  }
+}
+
+.pulse-amber {
+  animation: gentle-pulse 2.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pulse-amber {
+    animation: none;
+  }
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-sage-deep);
+  outline-offset: 2px;
+}
